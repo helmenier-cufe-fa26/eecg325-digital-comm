@@ -31,10 +31,12 @@ All tutorial recordings and topic-specific walkthroughs are organized on YouTube
 | **Sheet 02** | Revision | [Sheet](tutorials/sheet-02/sheet.pdf) \| [Notes](tutorials/sheet-02/notes.pdf) \| [Solution](tutorials/sheet-02/solution.pdf) | [Watch](https://youtu.be/kzXkC4Vdj_w?si=u8P19eSih_L_7TFW) \| [Watch](https://youtu.be/7ncXqayJwy4?si=XMatsDT4wRckuJ9w) | [Watch](https://youtu.be/peECKPY3Fc0?si=tYc0OCmO6_IeLM9D) |
 | **Sheet 03** | Random Process | [Sheet](tutorials/sheet-03/sheet.pdf) \| [Notes](tutorials/sheet-03/notes.pdf) \| [Solution](tutorials/sheet-03/solution.pdf) | [Watch](https://youtu.be/EDeiFYCDqVg?si=MIxGpZAciwFZX4P4) | [Watch](https://youtu.be/SkpaolECXqU?si=J3sFKgwEGHeDn6rl) |
 | **Sheet 04** | Matched Filters | [Sheet](tutorials/sheet-04/sheet.pdf) \| [Notes](tutorials/sheet-04/notes.pdf) \| [Solution](tutorials/sheet-04/solution.pdf) | [Watch](https://youtu.be/J90OKJYdynM?si=wo-Fiz4jKUkfL2mB) | [Watch](https://youtu.be/o1G6b64uLmA?si=7bv-7gddIPvhY5q3) |
-| **Sheet 05** | Probability of error | [Sheet](tutorials/sheet-05/sheet.pdf) \| [Notes](tutorials/sheet-05/notes.pdf) \| [Solution](tutorials/sheet-05/solution.pdf) | | |
-| **Sheet 06** | Inter-symbol Interference  | [Sheet](tutorials/sheet-06/sheet.pdf) \| [Notes](tutorials/sheet-06/notes.pdf) \| [Solution](tutorials/sheet-06/solution.pdf) | | |
-| **Sheet 07** | Signal Space | [Sheet](tutorials/sheet-07/sheet.pdf) \| [Notes](tutorials/sheet-07/notes.pdf) \| [Solution](tutorials/sheet-07/solution.pdf) | | |
-| **Sheet 08** | Passband Transmission | [Sheet](tutorials/sheet-08/sheet.pdf) \| [Notes](tutorials/sheet-08/notes.pdf) \| [Solution](tutorials/sheet-08/solution.pdf) | | |
+| **Sheet 05** | Probability of error | [Sheet](tutorials/sheet-05/sheet.pdf) \| [Notes](tutorials/sheet-05/notes.pdf) \| [Solution](tutorials/sheet-05/solution.pdf) | [Watch](https://youtu.be/SQkiR0sXV6A?si=EQUZ5Sxkf9U4tL88) | [Watch](https://youtu.be/btGDlEMtf10?si=iMmP1_CAZWg2bDaS) |
+| **Sheet 06** | Inter-symbol Interference  | [Sheet](tutorials/sheet-06/sheet.pdf) \| [Notes](tutorials/sheet-06/notes.pdf) \| [Solution](tutorials/sheet-06/solution.pdf) | [Watch](https://youtu.be/ieNk-2r_Scw?si=vFMOChwn_PCHlLh3) | [Watch](https://youtu.be/UTqVg0paoRo?si=4xw2TVIp8hLTnj8i) |
+| **Sheet 07** | Signal Space Analysis | [Sheet](tutorials/sheet-07/sheet.pdf) \| [Notes](tutorials/sheet-07/notes.pdf) \| [Solution](tutorials/sheet-07/solution.pdf) | [Watch](https://youtu.be/uVTyr-77lr8?si=26p0mY5HSd7wPdmY) | [Watch](https://youtu.be/1g-snU21-Yc?si=vYQYyCFVtNWCFBpm) |
+| **Sheet 08** | Passband Transmission | [Sheet](tutorials/sheet-08/sheet.pdf) \| [Notes](tutorials/sheet-08/notes.pdf) \| [Solution](tutorials/sheet-08/solution.pdf) | [Watch](https://youtu.be/w-iqUmikW94?si=HJ6mvGCV664ANU0R) | [Watch](https://youtu.be/6fMdbyyWUvo?si=KYqpcMZtctPPIFiR) |
+|  | Linear Code Block | | [Watch](https://youtu.be/FYgMrevU79w?si=qcRX_o5A92kqHHDY) |  |
+|  | Cyclic Code | | [Watch](https://youtu.be/j-XMSEaZQ4s?si=zg3vk7-guqqhyNQ2) |  |
 
 ## 🛠️ Assignments
 
